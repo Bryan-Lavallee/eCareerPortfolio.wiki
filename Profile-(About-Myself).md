@@ -7,13 +7,20 @@ My name is Bryan Lavallee and I am a 22 year old senior student at Seneca Colleg
 
 # Qualifications
 1. Honours Bachelor in Software Development from Seneca College.
+
 2. Tested at a Quality Assurance Analyst position and excelled.
+
 3. Fluent in numerous programming languages and development tools.
+
 4. Produced extensive projects while working in groups with zero conflicts with group members.
+
 5. Recognition of Achievement for Excellence in the American Sign Language program at Seneca College.
 
 # Goals
 1. Achieving a full-time position at a company to enhance my skills in software design and development while producing high quality work to help a company achieve success.
+
 2. Develop software to aid in everyday use of a computer system for individuals with all types of computer skills.
+
 3. Branch into business related roles while maintaining a requirement to continue utilizing my technical skills.
+
 4. Create software to help hearing individuals learn and become fluent in American Sign Language.
