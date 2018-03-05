@@ -1,5 +1,9 @@
-# About Me
-My name is Bryan Lavallee and I am a 22 year old senior student at Seneca College in the Software Development Honours Bachelor Program. I have a projected graduation date of Fall 2018 where I will obtain my degree with special recognition for completing all levels of American Sign Language offered at Seneca. My goal is to acquire a position at a company which I can utilize my strengths to deliver effective and quality solutions to potential issues. I specialize in Java but have an extensive skill set that can be found at (link skill page), with a unique skill of being semi-fluent in American Sign Language (ASL).  With having numerous interpersonal skills and a high level of problem-solving, I attack any issue presented and discover multiple solutions and implement the best one. Working in groups is no issue to me as I enjoy brainstorming with my peers to figure out a solution that everyone is comfortable with working towards. 
+<img src="https://user-images.githubusercontent.com/22038862/37000922-da6e5272-2092-11e8-90a2-7cdbfba6f292.png" height="350px" width="300px" align="left"/>
+
+<h1> About Me </h1>
+My name is Bryan Lavallee and I am a 22 year old senior student at Seneca College in the Software Development Honours Bachelor Program. I have a projected graduation date of Fall 2018 where I will obtain my degree with special recognition for completing all levels of American Sign Language offered at Seneca. My goal is to acquire a position at a company which I can utilize my strengths to deliver effective and quality solutions to potential issues. I specialize in Java but have an extensive skill set that can be found at (link skill page), with a unique skill of being semi-fluent in American Sign Language (ASL).  With having numerous interpersonal skills and a high level of problem-solving, I attack any issue presented and discover multiple solutions and implement the best one. Working in groups is no issue to me as I enjoy brainstorming with my peers to figure out a solution that everyone is comfortable with working towards.
+</div>
+ 
 
 # Qualifications
 1. Honours Bachelor in Software Development from Seneca College.
