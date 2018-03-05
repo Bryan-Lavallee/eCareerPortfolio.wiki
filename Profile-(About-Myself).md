@@ -24,3 +24,13 @@ My name is Bryan Lavallee and I am a 22 year old senior student at Seneca Colleg
 3. Branch into business related roles while maintaining a requirement to continue utilizing my technical skills.
 
 4. Create software to help hearing individuals learn and become fluent in American Sign Language.
+
+# Awards
+1. Amsdell Scholarship
+   * Awarded to students enrolled in the School of Information & Communications Technology. Selection is made by faculty members based on academic achievement. Eligible students must be Canadian citizens, permanent residents or protected persons, Ontario residents and have demonstrated financial need. (Seneca, 2018)
+
+2. American Sign Language Recognition of Achievement
+   * Awarded for completing three consecutive levels of American Sign Language curriculum at Seneca.
+
+3. Renewable Scholarship for Degree Programs.
+   * Awarded for maintaining a specific GPA. I was awarded the $1000 scholarship for four consecutive years as I maintained 80% average or a 3.6 GPA.
