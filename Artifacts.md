@@ -2,6 +2,12 @@
 
 #### 1. American Sign Language Tool
 
+##### Project Description
+
+This will be an application that is aimed to assist users in learning American Sign Language (ASL). It will consist of beginning level signs (words) and assist in all aspects of learning the language. This includes grammar, how to use in real-world scenario, the differences of area and how it affects certain signs, how to interact with deaf individuals and more. These concepts are taught through standard study techniques but users can make use of games to assist in learning as well. Application is still under development and hasn't been finished, and is my intellectual property. Therefore no picture is provided to protect my assets.
+
+***
+
 #### 2. NHL Original Six Teams Manager
 
 <p align="center">
