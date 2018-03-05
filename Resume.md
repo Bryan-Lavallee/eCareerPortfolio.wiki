@@ -13,4 +13,4 @@
 
 #### Want a Downloadable File?
 
-To download my resume as a PDF document, please click the following link: [Resume](eCareerPortfolio/Resume.pdf). 
+To download my resume as a PDF document, please click the following link: [Resume](https://github.com/Bryan-Lavallee/eCareerPortfolio/blob/master/Resume.pdf) and click on the download button. 
