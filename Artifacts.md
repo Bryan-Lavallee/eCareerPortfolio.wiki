@@ -1,5 +1,3 @@
-# Artifacts
-
 #### 1. American Sign Language Tool
 
 ##### Project Description
