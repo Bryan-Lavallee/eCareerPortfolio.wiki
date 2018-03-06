@@ -1,4 +1,4 @@
-Welcome to my - Bryan Lavallee -  eCareerPortfolio! Please use the links provided in the side menu to navigate throughout the portfolio. The following information is provided to help a possible employer or project team member to learn more insight about myself. This portfolio consists of (click on the heading to be taken to that page):
+Welcome to my - Bryan Lavallee -  eCareerPortfolio! Please use the links provided in the side menu to navigate throughout the portfolio. The following information is provided to help a possible employer or project team member to learn more insight about myself. This portfolio consists of:
 
 1. [About Me Page](https://github.com/Bryan-Lavallee/eCareerPortfolio/wiki/Profile-(About-Myself))
    * Information that showcases who I am and what I have been doing at Seneca throughout my education.
