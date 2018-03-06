@@ -1,5 +1,3 @@
-# Skills
-
 <p align="center">
     <img src="https://user-images.githubusercontent.com/22038862/37003545-7234e28a-209b-11e8-9255-74bbfdf4d76f.png"/>
 </p>
