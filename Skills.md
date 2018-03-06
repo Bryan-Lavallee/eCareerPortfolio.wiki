@@ -5,7 +5,7 @@
 ### Breakdown of Skills
 
 #### Technical
-All of the skills listed above were developed during my programming career starting back in Grade 10 of High School. Over the course of my educational career at Seneca, all of these skills have been polished and thoroughly tested. I have created several projects to ensure my technical skills do not diminish, while the majority of those projects being school related. However, one project that I am continuing working on is an application that helps a user learn American Sign Language. This is also on my GitHub, located (make link). It is still under development but it continually tests my Swift knowledge and my knowledge on how to create a pleasant user interface experience.
+All of the skills listed above were developed during my programming career starting back in Grade 10 of High School. Over the course of my educational career at Seneca, all of these skills have been polished and thoroughly tested. I have created several projects to ensure my technical skills do not diminish, while the majority of those projects being school related. However, one project that I am continuing working on is an application that helps a user learn American Sign Language. It is still under development but it continually tests my Swift knowledge and my knowledge on how to create a pleasant user interface experience.
 
 #### Interpersonal
 With the majority of my skills being technical, one may think that I do not possess many interpersonal or transferable skills, however that is not the case. Throughout my co-operative placement at Municipal Property Assessment Corporation (MPAC) and working in group projects, my interpersonal skills have been tested and never failed. The following list are some of my robust interpersonal skills:
